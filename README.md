@@ -1,6 +1,6 @@
 # BranchState
 
-[![Docker](https://img.shields.io/badge/Docker-ready-2496ED?logo=docker&logoColor=white)](https://github.com/uniqueopensource/branchstate#run-with-docker)
+[![Docker pulls](https://img.shields.io/docker/pulls/uniqueoss/branchstate?logo=docker&logoColor=white&label=docker%20pulls&color=2496ED)](https://hub.docker.com/r/uniqueoss/branchstate)
 
 **Branch everything. Experiment without fear.** A local-first application-state branching toolkit from Unique Open Sources. BranchState snapshots SQLite and local files, with optional managed PostgreSQL, Redis and Valkey adapters. Restores go into separate writable environments without overwriting the source.
 
@@ -41,10 +41,10 @@ A runnable [synthetic messaging example](examples/messaging-branches/README.md) 
 No Rust or Node needed. From the project you want to branch:
 
 ```sh
-docker run --rm -v "${PWD}:/project" $(docker build -q https://github.com/uniqueopensource/branchstate.git) init
+docker run --rm -v "${PWD}:/project" uniqueoss/branchstate init
 ```
 
-The first run builds the image from this repository, so it takes a little longer. The command is the same in Bash, zsh and PowerShell. The dashboard listens only on loopback, so run that part from a source build.
+The command is the same in Bash, zsh and PowerShell. The dashboard listens only on loopback, so run that part from a source build.
 
 ## Safe iteration
 
