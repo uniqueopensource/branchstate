@@ -75,3 +75,11 @@ Use `branchstate branch rename experiment payment-test` to change the name witho
 - Save catalog backups and portable snapshot exports outside both registered source paths and BranchState's managed directory. This keeps them out of later snapshots, but doesn't make a private export safe to share.
 
 [Development status](docs/development-status.md) · [Benchmarks](docs/benchmarks/) · [Security model](docs/security-model.md) · [Market research](docs/market-research.md) · [Roadmap](ROADMAP.md)
+
+<!-- CONTRIBUTORS:START -->
+<h2>Contributors <a href="https://github.com/uniqueopensource/branchstate/graphs/contributors"><img src="https://raw.githubusercontent.com/uniqueopensource/branchstate/main/.github/contributors/count.svg" alt="2" height="20" align="top"/></a></h2>
+<p>
+  <a href="https://github.com/KPhanindraReddy" title="KPhanindraReddy"><img src="https://raw.githubusercontent.com/uniqueopensource/branchstate/main/.github/contributors/kphanindrareddy.svg" width="40" height="40" alt="KPhanindraReddy"/></a>
+  <a href="https://github.com/durgeshmatam" title="durgeshmatam"><img src="https://raw.githubusercontent.com/uniqueopensource/branchstate/main/.github/contributors/durgeshmatam.svg" width="40" height="40" alt="durgeshmatam"/></a>
+</p>
+<!-- CONTRIBUTORS:END -->
