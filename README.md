@@ -1,8 +1,36 @@
-# BranchState
+<div align="center">
 
+<h1>BranchState</h1>
+
+**Branch everything. Experiment without fear.**
+
+Snapshot SQLite and local files, and try changes in a separate copy.
+
+[Website](https://uniqueoss.com) · [Issues](https://github.com/uniqueopensource/branchstate/issues)
+
+[![Tests](https://github.com/uniqueopensource/branchstate/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/uniqueopensource/branchstate/actions/workflows/ci.yml)
 [![Docker pulls](https://img.shields.io/docker/pulls/uniqueoss/branchstate?logo=docker&logoColor=white&label=docker%20pulls&color=2496ED)](https://hub.docker.com/r/uniqueoss/branchstate)
+[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/branchstate?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/branchstate/stargazers)
+[![License](https://img.shields.io/badge/license-MIT-2EA44F)](LICENSE)
 
-**Branch everything. Experiment without fear.** A local-first application-state branching toolkit from Unique Open Sources. BranchState snapshots SQLite and local files, with optional managed PostgreSQL, Redis and Valkey adapters. Restores go into separate writable environments without overwriting the source.
+</div>
+
+**Windows PowerShell, macOS and Linux (Docker)**
+
+```sh
+docker run --rm -v "${PWD}:/project" uniqueoss/branchstate init
+```
+
+**From source, with Rust and Node.js 24**
+
+```sh
+git clone https://github.com/uniqueopensource/branchstate
+cd branchstate
+npm --prefix packages/dashboard run build
+cargo build --release --locked
+```
+
+A local-first application-state branching toolkit from Unique Open Sources. BranchState snapshots SQLite and local files, with optional managed PostgreSQL, Redis and Valkey adapters. Restores go into separate writable environments without overwriting the source.
 
 **Status: source under development; no public release.** This is not a production backup tool or a Git replacement. It needs no login, paid service or cloud account to run. The [source build and test matrix](https://github.com/uniqueopensource/branchstate/actions/runs/48058265965) for `a06dd52` passed on Linux, macOS and Windows. This does not verify installers or native-service operation on all three platforms.
 
