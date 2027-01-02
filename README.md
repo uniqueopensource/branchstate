@@ -10,7 +10,6 @@ Snapshot SQLite and local files, and try changes in a separate copy.
 
 [![Tests](https://github.com/uniqueopensource/branchstate/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/uniqueopensource/branchstate/actions/workflows/ci.yml)
 [![Docker pulls](https://img.shields.io/docker/pulls/uniqueoss/branchstate?logo=docker&logoColor=white&label=docker%20pulls&color=2496ED)](https://hub.docker.com/r/uniqueoss/branchstate)
-[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/branchstate?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/branchstate/stargazers)
 [![License](https://img.shields.io/badge/license-MIT-2EA44F)](LICENSE)
 
 </div>
